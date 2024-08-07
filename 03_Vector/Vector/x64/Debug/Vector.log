@@ -1,0 +1,3 @@
+﻿  Vector.cpp
+D:\vs2022 projects\Vector\Vector\Vector.cpp(13,26): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  Vector.vcxproj -> D:\vs2022 projects\Vector\x64\Debug\Vector.exe
