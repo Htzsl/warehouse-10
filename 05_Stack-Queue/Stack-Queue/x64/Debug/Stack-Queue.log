@@ -1,0 +1,3 @@
+﻿  Test.cpp
+D:\vs2022 projects\Stack-Queue\Stack-Queue\PriorityQueue.h(42,25): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  Stack-Queue.vcxproj -> D:\vs2022 projects\Stack-Queue\x64\Debug\Stack-Queue.exe
